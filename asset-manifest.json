@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/nippon-paint-sedulur/static/css/main.66407ad8.css",
-    "main.js": "/nippon-paint-sedulur/static/js/main.bb0400c6.js",
+    "main.js": "/nippon-paint-sedulur/static/js/main.6fd27056.js",
     "index.html": "/nippon-paint-sedulur/index.html",
     "main.66407ad8.css.map": "/nippon-paint-sedulur/static/css/main.66407ad8.css.map",
-    "main.bb0400c6.js.map": "/nippon-paint-sedulur/static/js/main.bb0400c6.js.map"
+    "main.6fd27056.js.map": "/nippon-paint-sedulur/static/js/main.6fd27056.js.map"
   },
   "entrypoints": [
     "static/css/main.66407ad8.css",
-    "static/js/main.bb0400c6.js"
+    "static/js/main.6fd27056.js"
   ]
 }
